@@ -4,7 +4,6 @@
 #include "List.h"
 #include "ListArray.h"
 #include "Shape.h"
-using namespace std;
 
 class Drawing {
     private:
